@@ -26,9 +26,9 @@ import numpy as np
 from mediapipe.tasks.python import BaseOptions
 from mediapipe.tasks.python import vision
 
-MODEL_DIR = Path(__file__).parent / "models"
-HAND_MODEL = MODEL_DIR / "hand_landmarker.task"
-FACE_MODEL = MODEL_DIR / "face_landmarker.task"
+
+HAND_MODEL = Path(__file__).parent / "hand_landmarker.task"
+FACE_MODEL = Path(__file__).parent / "face_landmarker.task"
 
 HAND_CONNECTIONS = vision.HandLandmarksConnections.HAND_CONNECTIONS
 FACE_OVAL = vision.FaceLandmarksConnections.FACE_LANDMARKS_FACE_OVAL
